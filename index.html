@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Hero Section -->
+    <header>
+        <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+            <span class="toggle-icon">🌙</span>
+        </button>
+        <div class="hero-flex">
+            <div class="hero-left">
+                <p class="hero-greeting">Hi, I'm Pranay Jadhav —</p>
+                <div class="hero-title">
+                    <div class="hero-title-word hero-title-accent1">Full Stack</div>
+                    <div class="hero-title-word hero-title-accent2">Engineer.</div>
+                </div>
+                <p class="hero-description">Code craftsman with a thing for clean architecture and products that
+                    actually ship. Always up for a freelance build, a tricky problem, or a good collaboration.</p>
+                <div class="hero-buttons">
+                    <button class="hero-btn hero-btn-primary">Get in touch →</button>
+                    <button class="hero-btn hero-btn-secondary">View my work</button>
+                </div>
+            </div>
+            <div class="hero-right">
+                <div class="status-card">
+                    <div class="status-badge">
+                        <span class="status-badge-dot"></span>
+                        AVAILABLE
+                    </div>
+                    <p class="status-subtitle">Open to work</p>
+                    <h3 class="status-title">HIRE<br>ME.</h3>
+                    <ul class="status-services">
+                        <li class="status-service-item">Payroll roles</li>
+                        <li class="status-service-item">Consulting & advisory</li>
+                        <li class="status-service-item">Remote and Hybrid Work</li>
+                    </ul>
+                    <button class="status-button">Download Resume</button>
+                </div>
+            </div>
+        </div>
+        <div class="tagline">Building scalable systems and elegant solutions</div>
+    </header>
+
+    <section class="projects section-divider">
+
+    </section>
+    <section class="projects" id="projects">
+
+        <div class="section-header">
+            <h2>Projects &amp; Case Studies</h2>
+            <div class="line"></div>
+        </div>
+
+        <div class="filter-tabs">
+            <button class="tab active" data-filter="all">All</button>
+            <button class="tab" data-filter="fullstack">Full-Stack</button>
+            <button class="tab" data-filter="frontend">Frontend</button>
+            <button class="tab" data-filter="data">Data</button>
+            <button class="tab" data-filter="mobile">Mobile</button>
+        </div>
+
+        <div class="projects-count" id="count">Showing 5 projects</div>
+
+        <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <!-- Modal -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose">✕</button>
+            <div class="modal-tag" id="mTag"></div>
+            <div class="modal-title" id="mTitle"></div>
+            <div class="modal-stack" id="mStack"></div>
+
+            <div class="modal-section-label">Problem</div>
+            <div class="modal-body" id="mProblem"></div>
+            <div class="modal-divider"></div>
+
+            <div class="modal-section-label">Process</div>
+            <div class="modal-body" id="mProcess"></div>
+            <div class="modal-divider"></div>
+
+            <div class="modal-section-label">Solution</div>
+            <div class="modal-body" id="mSolution"></div>
+            <div class="modal-divider"></div>
+
+            <div class="modal-section-label">Results</div>
+            <div class="modal-results" id="mResults"></div>
+        </div>
+    </div>
+
+    <section class="projects section-divider">
+
+    </section>
+    <!-- About Me Section -->
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p style="align-self: center;">I'm a full-stack software engineer with 6+ years of experience building scalable
+            web applications and
+            leading
+            engineering teams. I started my career as a frontend developer at a startup, then expanded my skills to
+            backend systems, DevOps, and machine learning.</p>
+        <p>I'm passionate about solving complex technical problems, mentoring junior developers, and writing clean,
+            maintainable code. I've worked on projects ranging from real-time collaboration tools to ML-powered
+            recommendation engines, always focusing on user experience and system performance.</p>
+        <p>Beyond code, I love contributing to open-source projects, writing technical blogs, and speaking at tech
+            conferences. When I'm not coding, you'll find me exploring new technologies, contributing to the
+            developer
+            community, or hiking trails near my home.</p>
+    </section>
+
+    <section class="projects section-divider">
+    </section>
+
+    <section class="contact section-divider" id="contact">
+        <div class="contact-container">
+            <div class="contact-info-side">
+                <span class="contact-pretitle">Ready to build?</span>
+                <h2 class="contact-main-title">Let's <span class="hero-title-accent1">Freeze</span> <br> a Moment In
+                    Time.</h2>
+                <p class="contact-subtext">Currently accepting new projects for <span
+                        class="year-highlight">2026</span>.</p>
+
+                <div class="contact-methods">
+                    <a href="mailto:alex.chen@email.com" class="method-link">jadhavpranay08@gmail.com</a>
+                    <div class="social-pills">
+                        <a href="https://www.linkedin.com/in/pranayaj/" class="pill">LinkedIn</a>
+                        <a href="https://github.com/PranayAJ" class="pill">GitHub</a>
+                        <a href="https://x.com/08yanarP" class="pill">X</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-card">
+                <form class="contact-form">
+                    <div class="input-group">
+                        <label>Name</label>
+                        <input type="text" placeholder="Pranay Jadhav" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Email</label>
+                        <input type="email" placeholder="pranay@winter.com" required>
+                    </div>
+                    <div class="input-group">
+                        <label>Message</label>
+                        <textarea rows="4" placeholder="What's on your mind?" required></textarea>
+                    </div>
+                    <button type="submit" class="hero-btn hero-btn-primary">
+                        Send Message
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+</body>
+<script>
+    const themeToggle = document.getElementById('themeToggle');
+    const root = document.documentElement;
+    function setTheme(theme) {
+        if (theme === 'dark') {
+            root.setAttribute('data-theme', 'dark');
+            themeToggle.textContent = '𖤓';
+        } else {
+            root.setAttribute('data-theme', 'light');
+            themeToggle.textContent = '☾';
+        }
+        localStorage.setItem('theme', theme);
+    }
+    // Load theme from localStorage or system preference
+    const savedTheme = localStorage.getItem('theme');
+    const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    setTheme(savedTheme ? savedTheme : (prefersDark ? 'dark' : 'light'));
+    themeToggle.addEventListener('click', () => {
+        const current = root.getAttribute('data-theme');
+        setTheme(current === 'dark' ? 'light' : 'dark');
+    });
+
+    const projects = [
+        {
+            tag: "Full-Stack",
+            filter: "fullstack",
+            title: "E-Commerce Analytics Dashboard",
+            stack: "JavaScript · React · Node.js · MongoDB",
+            summary: "Real-time insights into sales, inventory, and customer behavior, replacing fragmented spreadsheet workflows.",
+            problem: "A mid-size retail company needed real-time insights into sales performance, inventory, and customer behavior but was using spreadsheets and fragmented data sources.",
+            process: "Conducted user interviews with stakeholders, designed wireframes and mockups, prototyped key features, and iterated based on feedback.",
+            solution: "Built a responsive, full-stack dashboard with live data synchronization, custom analytics charts, and role-based access controls. Integrated with their existing POS system and inventory database.",
+            results: [
+                { metric: "80%", label: "Reporting Time Reduced" },
+                { metric: "15%", label: "Sales Increase (Q1)" },
+                { metric: "5k+", label: "Daily Active Users" },
+                { metric: "3mo", label: "To Full Adoption" },
+            ]
+        },
+        {
+            tag: "Frontend",
+            filter: "frontend",
+            title: "Design System & Component Library",
+            stack: "React · TypeScript · Storybook · Figma",
+            summary: "A unified component library powering three products and eliminating UI inconsistencies across teams.",
+            problem: "Three separate product teams were building duplicate components with no shared design language, causing visual fragmentation.",
+            process: "Audited existing components across codebases, ran design workshops, established tokens and patterns in Figma, then built in code.",
+            solution: "Shipped 60+ components with full a11y compliance, dark/light themes, and interactive Storybook docs. Adopted across all three products.",
+            results: [
+                { metric: "60+", label: "Components Shipped" },
+                { metric: "40%", label: "Dev Speed Increase" },
+                { metric: "3", label: "Products Unified" },
+            ]
+        },
+        {
+            tag: "Data",
+            filter: "data",
+            title: "Predictive Inventory Engine",
+            stack: "Python · FastAPI · PostgreSQL · scikit-learn",
+            summary: "ML-driven demand forecasting that cut overstock costs by a third for a logistics client.",
+            problem: "Overstock and stockouts were costing the client $2M annually with no systematic way to forecast demand.",
+            process: "Analyzed 3 years of historical data, tested multiple forecasting models, built a feedback loop with warehouse managers.",
+            solution: "Deployed a gradient boosting model behind a FastAPI service, feeding forecasts directly into the procurement workflow.",
+            results: [
+                { metric: "32%", label: "Overstock Reduction" },
+                { metric: "$680k", label: "Annual Savings" },
+                { metric: "94%", label: "Forecast Accuracy" },
+            ]
+        },
+        {
+            tag: "Mobile",
+            filter: "mobile",
+            title: "Field Service Mobile App",
+            stack: "React Native · Expo · SQLite · AWS",
+            summary: "Offline-capable app for 200+ field technicians, replacing paper forms and reducing job completion time.",
+            problem: "Technicians worked in low-connectivity areas with paper-based job sheets, causing delays and data loss.",
+            process: "Embedded with field teams for a week to map real workflows. Designed for one-handed, glove-friendly use.",
+            solution: "Cross-platform app with full offline sync, photo capture, digital signatures, and auto-upload on reconnect.",
+            results: [
+                { metric: "60%", label: "Faster Job Completion" },
+                { metric: "0", label: "Lost Reports" },
+                { metric: "200+", label: "Technicians Onboarded" },
+            ]
+        },
+        {
+            tag: "Full-Stack",
+            filter: "fullstack",
+            title: "Multi-Tenant SaaS Platform",
+            stack: "Next.js · Prisma · Stripe · Vercel",
+            summary: "A white-label SaaS platform with per-tenant customization, billing, and admin tooling from ground up.",
+            problem: "Client needed to offer their B2B tool to enterprises with custom branding and isolated data per organization.",
+            process: "Architected multi-tenancy model, built billing flows with Stripe, and created an admin dashboard for tenant management.",
+            solution: "Full platform with SSO, subdomain routing, role-based permissions, usage metering, and automated onboarding flows.",
+            results: [
+                { metric: "12", label: "Enterprise Clients" },
+                { metric: "99.9%", label: "Uptime SLA" },
+                { metric: "4wk", label: "MVP Delivery" },
+            ]
+        }
+    ];
+    let activeFilter = 'all';
+
+    function renderCards() {
+        const grid = document.getElementById('projectGrid');
+        const count = document.getElementById('count');
+        const filtered = activeFilter === 'all' ? projects : projects.filter(p => p.filter === activeFilter);
+        count.textContent = `Showing ${filtered.length} project${filtered.length !== 1 ? 's' : ''}`;
+        grid.innerHTML = filtered.map((p, i) => `
+    <div class="project-card" onclick="openModal(${projects.indexOf(p)})" style="animation-delay:${i * 60}ms">
+      <div class="card-tag">${p.tag}</div>
+      <div class="card-title">${p.title}</div>
+      <div class="card-stack">${p.stack}</div>
+      <div class="card-summary">${p.summary}</div>
+      <div class="card-result">
+        <span class="metric">${p.results[0].metric}</span>
+        <span>${p.results[0].label}</span>
+      </div>
+      <span class="expand-hint">view case study →</span>
+    </div>
+  `).join('');
+    }
+
+    function openModal(i) {
+        const p = projects[i];
+        document.getElementById('mTag').textContent = p.tag;
+        document.getElementById('mTitle').textContent = p.title;
+        document.getElementById('mStack').textContent = p.stack;
+        document.getElementById('mProblem').textContent = p.problem;
+        document.getElementById('mProcess').textContent = p.process;
+        document.getElementById('mSolution').textContent = p.solution;
+        document.getElementById('mResults').innerHTML = p.results.map(r =>
+            `<div class="result-chip"><strong>${r.metric}</strong>${r.label}</div>`
+        ).join('');
+        document.getElementById('modalOverlay').classList.add('open');
+    }
+
+    document.getElementById('modalClose').onclick = () => document.getElementById('modalOverlay').classList.remove('open');
+    document.getElementById('modalOverlay').onclick = e => { if (e.target.id === 'modalOverlay') document.getElementById('modalOverlay').classList.remove('open'); };
+    document.addEventListener('keydown', e => { if (e.key === 'Escape') document.getElementById('modalOverlay').classList.remove('open'); });
+
+    document.querySelectorAll('.tab').forEach(tab => {
+        tab.onclick = () => {
+            document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+            tab.classList.add('active');
+            activeFilter = tab.dataset.filter;
+            renderCards();
+        };
+    });
+
+    renderCards();
+</script>
+
+</html>

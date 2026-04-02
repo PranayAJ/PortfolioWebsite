@@ -1,0 +1,1075 @@
+:root {
+    /* Base */
+    --bg: #0b0f14;
+    --text: #e6edf3;
+
+    /* Surfaces */
+    --surface: #121821;
+    --surface-soft: #0f141b;
+
+    /* Borders */
+    --border: #1f2a36;
+
+    /* Muted text */
+    --muted: #8b98a5;
+
+    /* Accent (neon cyan) */
+    --accent: #22d3ee;
+
+    /* Buttons */
+    --button-bg: #eaf5f7;
+    --button-text: #001018;
+
+    /* Effects */
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.35);
+}
+
+[data-theme="light"] {
+    /* Base */
+    --bg: #f4f7fb;
+    --text: #0f1720;
+
+    /* Surfaces */
+    --surface: #ffffff;
+    --surface-soft: #e9eef5;
+
+    /* Borders */
+    --border: #d6dde6;
+
+    /* Muted text */
+    --muted: #5f6b7a;
+
+    /* Accent */
+    --accent: #136270;
+
+    /* Buttons */
+    --button-bg: #0891b2;
+    --button-text: #ffffff;
+
+    /* Effects */
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+}
+
+html {
+    box-sizing: border-box;
+    font-family: 'Georgia', 'Garamond', serif;
+    font-size: 100%;
+    /* 16px base */
+}
+
+*,
+*:before,
+*:after {
+    box-sizing: inherit;
+}
+
+html,
+body {
+    padding: 0;
+    margin: 0;
+    max-width: 100vw;
+    overflow-x: clip;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    transition: background 0.3s, color 0.3s;
+    min-height: 100vh;
+}
+
+.section-divider {
+    position: relative;
+}
+
+.section-divider::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 10.4vw;
+    right: 10.4vw;
+    height: 1px;
+    background: var(--text);
+}
+
+header {
+    background: var(--header-bg);
+    color: var(--header-text);
+    transition: background 0.3s, color 0.3s;
+    padding: 5vh 1.25rem 4vh 1.25rem;
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 4vh;
+    position: relative;
+    box-sizing: border-box;
+}
+
+section {
+    width: 100%;
+    max-width: 100vw;
+    padding: 2vh 1.25rem 2vh 1.25rem;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+}
+
+.tagline {
+    font-size: 1.4rem;
+    margin-top: 2rem;
+    font-weight: 700;
+    letter-spacing: -0.06rem;
+    text-align: center;
+}
+
+.hero-flex {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 68.75rem;
+    margin: 0 auto;
+    gap: 2.5rem;
+    padding: 0 2.5rem;
+    box-sizing: border-box;
+    flex: 1;
+    align-self: center;
+}
+
+.hero-left {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1.5rem;
+    justify-content: flex-start;
+    max-width: 37.5rem;
+}
+
+.hero-greeting {
+    font-size: 1.1rem;
+    color: var(--accent);
+    margin: 0;
+    font-weight: 400;
+    letter-spacing: 0.06rem;
+    font-style: italic;
+}
+
+.hero-title {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    margin: 0;
+    line-height: 1.15;
+}
+
+.hero-title-word {
+    font-size: clamp(3rem, 8vw, 5rem);
+    font-weight: 800;
+    letter-spacing: -0.1rem;
+}
+
+.hero-title-accent1 {
+    color: var(--accent)
+}
+
+.hero-title-accent2 {
+    color: var(--button-bg);
+}
+
+.hero-description {
+    font-size: 1.1rem;
+    color: var(--muted);
+    line-height: 1.6;
+    margin: 0;
+    max-width: 31.25rem;
+    font-weight: 300;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 1rem;
+    margin-top: 0.5rem;
+}
+
+.hero-btn {
+    padding: 0.875rem 1.75rem;
+    border: none;
+    border-radius: 3.125rem;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero-btn-primary {
+    background: var(--button-bg);
+    color: var(--button-text);
+    font-weight: 700;
+}
+
+.hero-btn-primary:hover {
+    transform: translateY(-0.125rem);
+    box-shadow: 0 0.5rem 1.5rem var(--border);
+}
+
+.hero-btn-secondary {
+    background: transparent;
+    color: var(--accent);
+    border: 2px solid var(--border);
+}
+
+.hero-btn-secondary:hover {
+    background: var(--accent);
+    transform: translateY(-0.125rem);
+    border-color: var(--accent);
+    box-shadow: 0 0.5rem 1.5rem var(--border);
+    color: var(--button-text);
+}
+
+.hero-right {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.75rem;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.status-card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    background: var(--project-bg);
+    color: var(--text);
+    border-radius: 1.125rem;
+    border: 1px solid var(--muted);
+    box-shadow: 0 0.5rem 2rem var(--border);
+    padding: 2rem 1.75rem;
+    font-size: 1rem;
+    min-width: 17.5rem;
+    max-width: 20rem;
+    transition: all 0.3s ease;
+    position: relative;
+    animation: cardSwing 3s ease-in-out infinite;
+    transform-origin: top center;
+}
+
+@keyframes cardSwing {
+    0% {
+        transform: rotateZ(-3deg);
+    }
+
+    50% {
+        transform: rotateZ(3deg);
+    }
+
+    100% {
+        transform: rotateZ(-3deg);
+    }
+}
+
+.status-badge {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    width: fit-content;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.1rem;
+    color: var(--accent);
+    text-transform: uppercase;
+}
+
+.status-badge-dot {
+    width: 0.625rem;
+    height: 0.625rem;
+    border-radius: 50%;
+    background: var(--accent);
+    box-shadow: 0 0 0.75rem var(--accent);
+}
+
+.status-subtitle {
+    font-size: 0.85rem;
+    color: var(--muted);
+    letter-spacing: 0.06rem;
+    margin: 0;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.status-title {
+    font-weight: 800;
+    font-size: 3rem;
+    margin: 0;
+    line-height: 1;
+    color: var(--text);
+}
+
+.status-services {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 0.5rem 0;
+}
+
+.status-service-item {
+    font-size: 0.95rem;
+    color: var(--muted);
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    margin: 0;
+}
+
+.status-service-item::before {
+    content: '';
+    width: 0.5rem;
+    height: 0.5rem;
+    background: var(--accent);
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+.status-button {
+    background: transparent;
+    border: 2px solid var(--accent);
+    color: var(--accent);
+    padding: 0.75rem 1.25rem;
+    border-radius: 3.125rem;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    text-decoration: none;
+    letter-spacing: 0.03rem;
+    margin-top: 0.5rem;
+}
+
+.status-button:hover {
+    background: var(--accent);
+    color: var(--button-text);
+    transform: translateY(-0.125rem);
+    box-shadow: 0 0.25rem 1rem rgba(96, 213, 255, 0.3);
+}
+
+/* Projects Section */
+section.projects {
+    position: relative;
+    z-index: 1;
+    margin: 0 auto;
+}
+
+.section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 1.25rem;
+    margin-bottom: 3.5rem;
+}
+
+.section-header h2,
+section h2 {
+    font-weight: 300;
+    font-size: clamp(2rem, 5vw, 3.2rem);
+    letter-spacing: -0.02em;
+    color: var(--text);
+}
+
+.section-header .line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, var(--border), transparent);
+}
+
+.filter-tabs {
+    display: flex;
+    gap: 0.625rem;
+    flex-wrap: wrap;
+    margin-bottom: 2.5rem;
+}
+
+.tab {
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--muted);
+    background: transparent;
+    border: 1px solid rgba(168, 200, 232, 0.2);
+    padding: 0.375rem 1rem;
+    border-radius: 0.125rem;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.tab:hover,
+.tab.active {
+    background: rgba(126, 207, 255, 0.1);
+    border-color: var(--accent);
+    color: var(--accent);
+}
+
+.projects-count {
+    font-size: 0.72rem;
+    color: var(--muted);
+    letter-spacing: 0.04rem;
+    margin-bottom: 1.75rem;
+    opacity: 0.7;
+}
+
+.project-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(17.5rem, 1fr));
+    gap: 1rem;
+}
+
+.project-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    border-radius: 0.25rem;
+    padding: 1.75rem 1.5rem 1.5rem;
+    cursor: pointer;
+    overflow: hidden;
+    transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    backdrop-filter: blur(0.375rem);
+}
+
+.project-card:hover {
+    transform: translateY(-0.25rem);
+    border-color: rgba(126, 207, 255, 0.4);
+    box-shadow: 0 1rem 3rem rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(126, 207, 255, 0.08);
+}
+
+.card-tag {
+    font-size: 0.6rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.375rem;
+}
+
+.card-tag::before {
+    content: '';
+    display: inline-block;
+    width: 1rem;
+    height: 1px;
+    background: var(--accent);
+}
+
+.card-title {
+    font-weight: 400;
+    font-size: 1.25rem;
+    line-height: 1.3;
+    margin-bottom: 0.625rem;
+    letter-spacing: -0.01em;
+}
+
+.card-stack {
+    font-size: 0.63rem;
+    color: var(--muted);
+    letter-spacing: 0.05rem;
+    margin-bottom: 1rem;
+    opacity: 0.7;
+}
+
+.card-summary {
+    font-size: 0.78rem;
+    line-height: 1.65;
+    color: var(--muted);
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.card-result {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-top: 1.25rem;
+    padding-top: 1rem;
+    border-top: 1px solid var(--border);
+    font-size: 0.68rem;
+    color: var(--accent);
+}
+
+.card-result .metric {
+    font-weight: 400;
+    font-size: 0.9rem;
+}
+
+.expand-hint {
+    position: absolute;
+    bottom: 0.75rem;
+    right: 1rem;
+    font-size: 0.6rem;
+    letter-spacing: 0.1em;
+    color: var(--muted);
+    opacity: 0;
+    transition: opacity 0.2s;
+    text-transform: uppercase;
+}
+
+/* ── Modal ── */
+.modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+
+    /* 1. Darken the background slightly */
+    background: var(--project-bg);
+
+    /* 2. The MAGIC: Blurs EVERYTHING behind this layer */
+    backdrop-filter: blur(0.75rem);
+    /* 12px blur */
+    -webkit-backdrop-filter: blur(0.75rem);
+    /* Safari support */
+
+    /* 3. Animation */
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.modal-overlay.open {
+    opacity: 1;
+    pointer-events: all;
+}
+
+.modal {
+    background: var(--bg);
+    /* Very faint white */
+
+    /* 4. Secondary blur for the box itself */
+    backdrop-filter: blur(1.5rem);
+
+    /* 5. Realistic Ice Border */
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+
+    width: 100%;
+    max-width: 40rem;
+    /* 640px */
+    max-height: 85vh;
+    padding: 3rem 2.5rem;
+    position: relative;
+    overflow-y: auto;
+
+    /* 6. Deep Shadow to make it "float" */
+    box-shadow: 0 2rem 5rem var(--muted),
+        inset 0 0 1rem var(--border);
+
+    transform: scale(0.9) translateY(2rem);
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.modal-overlay.open .modal {
+    transform: scale(1) translateY(0);
+}
+
+.modal-close {
+    position: absolute;
+    top: 1.25rem;
+    /* 20px */
+    right: 1.25rem;
+    /* 20px */
+    background: none;
+    border: 1px solid var(--border);
+    color: var(--muted);
+    width: 2rem;
+    /* 32px */
+    height: 2rem;
+    /* 32px */
+    border-radius: 0.125rem;
+    /* 2px */
+    cursor: pointer;
+    font-size: 1rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.modal-close:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    transform: scale(1.05);
+}
+
+.modal-tag {
+    font-size: 0.62rem;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 0.625rem;
+    /* 10px */
+}
+
+.modal-title {
+    font-size: 2rem;
+    font-weight: 300;
+    color: var(--snow);
+    margin-bottom: 0.375rem;
+    /* 6px */
+    letter-spacing: -0.02em;
+}
+
+.modal-stack {
+    font-size: 0.65rem;
+    color: var(--muted);
+    letter-spacing: 0.08em;
+    opacity: 0.7;
+    margin-bottom: 2rem;
+    /* 32px */
+}
+
+.modal-divider {
+    width: 3rem;
+    /* 48px */
+    height: 1px;
+    background: linear-gradient(to right, var(--border), transparent);
+    margin: 1.5rem 0;
+    /* 24px */
+}
+
+.modal-section-label {
+    font-size: 0.6rem;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    color: var(--glacier);
+    margin-bottom: 0.625rem;
+    /* 10px */
+}
+
+.modal-body {
+    font-size: 0.82rem;
+    line-height: 1.75;
+    color: var(--muted);
+    margin-bottom: 0.5rem;
+    /* 8px */
+}
+
+.modal-results {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    /* 16px */
+    margin-top: 0.5rem;
+    /* 8px */
+}
+
+.result-chip {
+    background: rgba(126, 207, 255, 0.08);
+    border: 1px solid rgba(126, 207, 255, 0.2);
+    border-radius: 0.125rem;
+    /* 2px */
+    padding: 0.625rem 1rem;
+    /* 10px 16px */
+    font-size: 0.7rem;
+    color: var(--accent);
+    letter-spacing: 0.04em;
+    transition: background 0.3s ease;
+}
+
+.result-chip:hover {
+    background: rgba(126, 207, 255, 0.15);
+}
+
+.result-chip strong {
+    display: block;
+    font-size: 1.4rem;
+    font-weight: 300;
+    line-height: 1;
+    margin-bottom: 0.1875rem;
+    /* 3px */
+    color: var(--snow);
+}
+
+/* ── Ice crystal decorations ── */
+.crystal {
+    position: absolute;
+    opacity: 0.04;
+    font-size: 6rem;
+    pointer-events: none;
+    user-select: none;
+    /* vh/vw helps positioning relative to viewport if used as BG decorations */
+    z-index: 0;
+}
+
+/* General Sections */
+.about {
+    background: var(--about-bg);
+    border-radius: 1.125rem;
+    padding-left: 20rem;
+    padding-right: 20rem;
+    font-size: 1.15rem;
+}
+
+.contact {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--bg);
+}
+
+.contact-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 68.75rem;
+    /* 1100px */
+    gap: 4rem;
+    padding: 0 2.5rem;
+}
+
+/* ── Left Side Text ── */
+.contact-info-side {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.contact-pretitle {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    letter-spacing: 0.2rem;
+    color: var(--accent);
+    font-weight: 700;
+}
+
+.contact-main-title {
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0;
+    font-weight: 800;
+}
+
+.contact-subtext {
+    font-size: 1.1rem;
+    color: var(--muted);
+    max-width: 25rem;
+}
+
+.year-highlight {
+    color: var(--text);
+    font-weight: 700;
+    border-bottom: 2px solid var(--accent);
+}
+
+/* ── Contact Methods & Pills ── */
+.contact-methods {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.method-link {
+    font-size: 1.25rem;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 300;
+    transition: color 0.3s;
+}
+
+.method-link:hover {
+    color: var(--accent);
+}
+
+.social-pills {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.pill {
+    padding: 0.5rem 1rem;
+    border: 1px solid var(--border);
+    border-radius: 2rem;
+    font-size: 0.75rem;
+    text-decoration: none;
+    color: var(--accent);
+    transition: all 0.3s ease;
+}
+
+.pill:hover {
+    background: var(--accent);
+    color: var(--button-text);
+    border-color: var(--accent);
+}
+
+/* ── The Form Card ── */
+.contact-form-card {
+    flex: 1;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    padding: 2.5rem;
+    border-radius: 1.25rem;
+    box-shadow: var(--shadow);
+    max-width: 31.25rem;
+    /* 500px */
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.input-group label {
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1rem;
+    font-weight: 700;
+    color: var(--muted);
+}
+
+.contact-form input,
+.contact-form textarea {
+    background: var(--surface-soft);
+    border: 1px solid var(--border);
+    border-radius: 0.5rem;
+    padding: 0.875rem;
+    color: var(--text);
+    font-family: inherit;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0.5rem rgba(96, 213, 255, 0.2);
+}
+
+.contact-form button {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+/* ── Responsive ── */
+@media (max-width: 60rem) {
+
+    /* 960px */
+    .contact-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 3rem;
+    }
+
+    .contact-info-side {
+        align-items: center;
+    }
+
+    .social-pills {
+        justify-content: center;
+    }
+
+    .contact-form-card {
+        width: 100%;
+    }
+}
+
+/*theme styles */
+.theme-toggle {
+    /* Position it globally */
+    position: fixed;
+    top: 1.5rem;
+    /* 24px */
+    right: 1.5rem;
+    /* 24px */
+    z-index: 2000;
+    /* Above everything else */
+
+    /* Arctic Styling */
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    backdrop-filter: blur(0.5rem);
+    /* Frost effect */
+
+    /* Layout */
+    display: flex;
+    align-items: center;
+    gap: 0.625rem;
+    /* 10px */
+    padding: 0.6rem 1.1rem;
+    border-radius: 3.125rem;
+    /* Pill shape */
+
+    /* Typography */
+    font-family: inherit;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.02rem;
+    cursor: pointer;
+
+    /* Animation */
+    transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    box-shadow: var(--shadow);
+}
+
+.theme-toggle:hover {
+    transform: translateY(-0.125rem);
+    border-color: var(--accent);
+    box-shadow: 0 0.5rem 1.5rem rgba(96, 213, 255, 0.2);
+}
+
+.theme-toggle:active {
+    transform: scale(0.95);
+}
+
+/* ── Dark Mode Adjustments ── */
+[data-theme="dark"] .theme-toggle {
+    background: rgba(35, 39, 42, 0.8);
+    /* Matching your --surface */
+    border-color: rgba(96, 213, 255, 0.3);
+}
+
+/* ── Responsive Scaling ── */
+@media (max-width: 30rem) {
+
+    /* 480px */
+    .theme-toggle {
+        top: 1rem;
+        right: 1rem;
+        padding: 0.5rem 0.8rem;
+        font-size: 0.75rem;
+    }
+
+    .toggle-text {
+        display: none;
+        /* Only show icon on very small screens to save space */
+    }
+}
+
+/*end of theme styles */
+
+/* Responsive adjustments */
+@media (max-width: 56.25rem) {
+
+    /* 900px */
+    .hero-flex {
+        flex-direction: column;
+        align-items: center;
+        gap: 2.5rem;
+        padding: 0 1.25rem;
+    }
+
+    .hero-title-word {
+        font-size: 3rem;
+    }
+
+    .section-divider::after {
+        left: 5.2vw;
+        right: 5.2vw;
+    }
+}
+
+@media (max-width: 48rem) {
+
+    /* 768px */
+    header {
+        padding: 4vh 1rem;
+    }
+
+    section {
+        padding: 5vh 1rem;
+    }
+
+    .projects,
+    .about,
+    .contact {
+        width: 100%;
+        align-self: center;
+        padding: 1rem 1rem;
+        border-radius: 0.875rem;
+    }
+
+    .section-divider::after {
+        left: 4.1vw;
+        right: 4.1vw;
+    }
+}
+
+@media (max-width: 37.5rem) {
+
+    /* 600px */
+    header {
+        padding-top: 3.75rem;
+        padding-bottom: 2.5rem;
+        height: auto;
+        min-height: 100vh;
+    }
+
+    .hero-left {
+        align-items: center;
+        text-align: center;
+    }
+
+    .hero-right {
+        align-items: center;
+        margin-top: 1rem;
+    }
+
+    .status-card {
+        padding: 1.5rem 1.25rem;
+        min-width: 15.6rem;
+    }
+
+    .status-title {
+        font-size: 2.2rem;
+    }
+}
+
+@media (max-width: 30rem) {
+
+    /* 480px */
+    .hero-title-word {
+        font-size: 3rem;
+        letter-spacing: -0.06rem;
+    }
+
+    .hero-btn {
+        flex: 1;
+        min-width: 7.5rem;
+        padding: 0.625rem 1rem;
+        font-size: 0.85rem;
+    }
+
+    .status-card {
+        max-width: 100%;
+    }
+
+    .status-title {
+        font-size: 1.8rem;
+    }
+}
